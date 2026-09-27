@@ -116,5 +116,47 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
   }
+  // Team Member Modal Interaction
+  const teamProfiles = document.querySelectorAll('.team-profile');
+  const modal = document.getElementById('team-modal');
+  const modalClose = document.getElementById('team-modal-close');
+  const modalImg = document.getElementById('team-modal-img');
+  const modalName = document.getElementById('team-modal-name');
+  const modalRole = document.getElementById('team-modal-role');
+  const modalBio = document.getElementById('team-modal-bio');
 
+  if (modal) {
+    teamProfiles.forEach(profile => {
+      profile.addEventListener('click', () => {
+        const img = profile.querySelector('img').src;
+        const name = profile.querySelector('.tp-name').innerText;
+        const role = profile.querySelector('.tp-role').innerText;
+        const bios = profile.querySelectorAll('p.tp-bio');
+        
+        modalImg.src = img;
+        modalName.innerText = name;
+        modalRole.innerText = role;
+        
+        modalBio.innerHTML = '';
+        bios.forEach(bio => {
+          const p = document.createElement('p');
+          p.innerText = bio.innerText;
+          modalBio.appendChild(p);
+        });
+        
+        modal.style.display = 'flex';
+      });
+    });
+
+    modalClose.addEventListener('click', () => {
+      modal.style.display = 'none';
+    });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.style.display = 'none';
+      }
+    });
+  }
 });
+

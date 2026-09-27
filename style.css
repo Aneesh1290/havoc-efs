@@ -2558,3 +2558,56 @@ transform 0.15s;
     display: block !important;
   }
 }
+
+/* ======= TEAM MODAL ======= */
+.team-modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.7);
+  z-index: 10000;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.team-modal-content {
+  background: #fff;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  padding: 40px;
+}
+.team-modal-close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 30px;
+  cursor: pointer;
+  color: #333;
+}
+.team-modal-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+.team-modal-name {
+  font-size: 28px;
+  color: var(--navy);
+  margin-bottom: 5px;
+}
+.team-modal-role {
+  font-weight: 700;
+  color: var(--red);
+  margin-bottom: 20px;
+}
+.team-modal-bio p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
