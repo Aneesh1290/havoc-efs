@@ -2481,22 +2481,7 @@ transform 0.15s;
 
 /* ======= FLOATING BOOK DEMO BUTTON ======= */
 .floating-demo-btn {
-  position: fixed;
-  bottom: 24px;
-  right: 24px;
-  z-index: 9999;
-  background-color: var(--red);
-  color: #fff;
-  padding: 14px 28px;
-  border-radius: 50px;
-  font-weight: 700;
-  font-size: 14px;
-  text-decoration: none;
-  box-shadow: 0 4px 15px rgba(192, 57, 43, 0.4);
-  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
-  display: flex;
-  align-items: center;
-  gap: 8px;
+  display: none !important;
 }
 
 .floating-demo-btn:hover {
@@ -2505,25 +2490,56 @@ transform 0.15s;
   box-shadow: 0 8px 20px rgba(26, 42, 94, 0.4);
 }
 
-.btn-demo-white {
+.nav-demo-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: #ffffff;
-  color: #ff5a1f;
-  padding: 14px 28px;
+  background-color: var(--red);
+  color: #ffffff;
+  padding: 10px 24px;
   border-radius: 999px;
   font-weight: 600;
   font-size: 15px;
   text-decoration: none;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  margin-left: 18px;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(192, 57, 43, 0.25);
   transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
 
-.btn-demo-white:hover {
-  background-color: #f8f9fa;
+.nav-demo-btn:hover {
+  background-color: var(--navy);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 6px 16px rgba(26, 42, 94, 0.3);
+}
+
+@media (max-width: 768px) {
+  .nav-demo-btn {
+    display: none;
+  }
+}
+
+@media (min-width: 769px) {
+  .nav-inner {
+    position: relative;
+    padding: 0 24px;
+    justify-content: space-between;
+  }
+
+  .nav-logo-img {
+    margin-left: 0 !important;
+  }
+
+  .nav-right {
+    position: static !important;
+    transform: none !important;
+    margin: 0 auto !important;
+  }
+
+  .nav-links {
+    position: static;
+    transform: none;
+  }
 }
 
 
