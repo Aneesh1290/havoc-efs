@@ -2505,6 +2505,27 @@ transform 0.15s;
   box-shadow: 0 8px 20px rgba(26, 42, 94, 0.4);
 }
 
+.btn-demo-white {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  color: #ff5a1f;
+  padding: 14px 28px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-demo-white:hover {
+  background-color: #f8f9fa;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}
+
 
 /* ======= CLEAN MOBILE NAV FIX ======= */
 @media (max-width: 768px) {
