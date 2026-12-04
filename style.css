@@ -2513,8 +2513,32 @@ transform 0.15s;
   box-shadow: 0 6px 16px rgba(26, 42, 94, 0.3);
 }
 
+.nav-enquire-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--navy);
+  color: #ffffff;
+  padding: 10px 24px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  margin-left: 10px;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(26, 42, 94, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-enquire-btn:hover {
+  background-color: var(--red);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(192, 57, 43, 0.3);
+}
+
 @media (max-width: 768px) {
-  .nav-demo-btn {
+  .nav-demo-btn,
+  .nav-enquire-btn {
     display: none;
   }
 }
